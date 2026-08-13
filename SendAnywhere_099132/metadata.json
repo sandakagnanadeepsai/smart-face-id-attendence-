@@ -1,0 +1,10 @@
+{
+  "name": "Smart Attendance & Performance Analyzer",
+  "description": "Computer vision facial recognition attendance system with linear algebra vector matching, cloud analytics dashboard, and Gemini AI correlation insights.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Run Dev Server (VS Code Debugger)",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 9229,
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen"
+    },
+    {
+      "name": "Run Python Desktop GUI (Tkinter)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/project17_gui.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}
